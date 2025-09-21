@@ -1,0 +1,13 @@
+#+TITLE: Device Control Utility
+
+* NAME
+  device-ctrl DEVICE <on|off>
+
+* DESCRIPTION
+  Controls if the specified device is plugged or not to its master device
+
+* SUPPORTED DEVICES 
+  - laptop-keyboard :: The laptop's integrated keyboard
+  
+* AUTHOR
+  Diacus Mágnuz =<diacus.magnuz@gmail.com>=

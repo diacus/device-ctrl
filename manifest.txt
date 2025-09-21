@@ -1,0 +1,9 @@
+Package: device-ctrl
+Version: 0.1.0
+Section: utilities
+Priority: optional
+Architecture: all
+Depends: xinput
+Maintainer: Diacus Mágnuz <diacus.magnuz@gmail.com>
+Description: Helper tool for turning on|off devices
+
